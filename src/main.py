@@ -1,0 +1,1 @@
+print("Palworld Save Analyzer")
